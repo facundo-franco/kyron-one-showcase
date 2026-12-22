@@ -46,6 +46,12 @@ Input → Intelligence → Calculation → Forecast
 
 Next.js · TypeScript · Tailwind CSS · Supabase · Vercel
 
+## Engineering Approach
+
+Built independently by Facundo Franco through an AI-native engineering workflow using Claude Code and ChatGPT.
+
+Development emphasizes modular architecture, secure private access, systematic verification and evidence-based evaluation.
+
 ## Status
 
 Private access. Active development.
