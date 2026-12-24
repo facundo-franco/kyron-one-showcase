@@ -1,6 +1,6 @@
 # KYRON ONE
 
-**Intelligence beyond the present.**
+**Intelligence for what happens next.**
 
 Private AI forecasting and predictive intelligence.
 
@@ -8,60 +8,62 @@ Private AI forecasting and predictive intelligence.
 
 ## Overview
 
-KYRON ONE combines artificial intelligence, real-world evidence,
-historical patterns and experimental numerical signals to investigate
-possible future outcomes.
+KYRON ONE combines real-world evidence, historical patterns and experimental symbolic signals to investigate possible future outcomes.
 
-Designed around probabilistic forecasting, scenario analysis
-and predictive evaluation.
+Designed around probabilistic forecasting, scenario analysis and systematic predictive evaluation.
 
 ## Core Intelligence Layers
 
 - Real-world intelligence
 - Historical intelligence
 - Experimental numerical signals
-- AI reasoning
+- Experimental astrological signals
+- AI reasoning (planned)
 - Predictive evaluation
 
 ## Methodology
 
-Each inquiry is designed to produce three comparable forecasts:
+The research framework evaluates five independent forecasting conditions:
 
 - Evidence only
 - Evidence combined with numerical signals
-- Evidence combined with randomized control signals
+- Evidence combined with astrological signals
+- Evidence combined with randomized numerical controls
+- Evidence combined with randomized astrological controls
 
-Numerology is treated as an unvalidated hypothesis.
-Its predictive contribution must be demonstrated against
-conventional forecasting baselines and randomized controls.
+Numerology and astrology are treated as unvalidated hypotheses. Their predictive contribution must be demonstrated against conventional forecasting baselines and independent randomized controls.
+
+Historical backtesting across 9,500 economic questions found no predictive improvement from either family of signals.
+
+The evidence-only forecast remains the primary output. Prospective evaluation is designed to test experimental signals against future outcomes.
 
 ## Private Forecast Lab
 
-An invitation-only intelligence workspace structured around
-four stages:
+An invitation-only intelligence workspace structured around four stages:
 
 Input → Intelligence → Calculation → Forecast
 
+Astrological signals are currently limited to the research framework.
+
 ## Technology
 
-Next.js · TypeScript · Tailwind CSS · Supabase · Vercel
+Next.js · TypeScript · Tailwind CSS · Supabase · Vercel · Astronomy Engine
 
 ## Engineering Approach
 
 Built independently by Facundo Franco through an AI-native engineering workflow using Claude Code and ChatGPT.
 
-Development emphasizes modular architecture, secure private access, systematic verification and evidence-based evaluation.
+Development emphasizes modular architecture, secure private access, reproducible forecasting, systematic verification and evidence-based evaluation.
 
 ## Status
 
 Private access. Active development.
 
-The authenticated workspace is operational.
-The forecasting engine is in development, and no validated
-predictive results have been published.
+The authenticated workspace is operational. The forecasting engine and experimental research framework continue to evolve.
 
-This repository is a public project showcase.
-The application source code remains private.
+No predictive advantage from symbolic signals has been established.
+
+This repository is a public project showcase. The application source code remains private.
 
 ## Founder
 
